@@ -15,3 +15,4 @@ Anime Box is an independent, fan-made platform and is not officially affiliated 
 
 SEE THE DOWNLOAD GUIDE FOR INSTALLATION.
 Thank You
+THE APK FOR ANDROID TV IS ALSO AVAILABLE UNDER A DIFFERENT RELEASE, PLEASE NOT IF YOU ARE A TV USER USING THE WEBSITE IN A BROWSER IS THE BEST OPTION ( https://animebox.base44.app) this is the official website launcher for tv.
